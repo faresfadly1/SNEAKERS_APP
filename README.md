@@ -121,7 +121,7 @@ Checked in December 2026 with Flutter 3.29.0:
 
 - `flutter pub get` installs the locked versions without errors
 - `flutter analyze` reports 2 style and deprecation hints, no errors
-- `flutter test` **fails**: `test/widget_test.dart` is still the counter example that Flutter creates, and this app has no counter. It has to be replaced with a real test.
+- `flutter test` passes 8 tests: the start screen, the navigation bar, the empty bag, opening a shoe and going back, choosing a size, adding a shoe only once, removing a shoe, and the total price
 
 ## ⚠️ Known Limitations
 
