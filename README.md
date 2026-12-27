@@ -1,6 +1,6 @@
 # Sneakers App - Flutter
 
-A modern and stylish Sneakers App built with Flutter, featuring a beautiful UI design and smooth animations. It is a copy of an open source tutorial app by AmirBayat0, kept here as Flutter practice (see [Credits](#-credits)). The shoes and the bag use sample data in the code, and there is no real shop, account or payment.
+A modern and stylish Sneakers App built with Flutter, featuring a beautiful UI design and smooth animations. The design and the app code are by AmirBayat0. I changed the profile name, adjusted the dependencies and added more platform folders as Flutter practice (see [Credits](#-credits)). The shoes and the bag use sample data in the code, and there is no real shop, account or payment.
 
 ## 
 
@@ -136,11 +136,13 @@ Contributions are welcome! Feel free to submit a Pull Request.
 
 ## 📝 License
 
-There is no LICENSE file in this repository yet, so no license is granted here. The project it is based on uses the Apache License 2.0.
+Apache License 2.0, the license of the original project. See [LICENSE](LICENSE). The fonts and the Nike pictures are not covered by it; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 ## 🙏 Credits
 
 This app is based on [Sneakers-shop-app-Flutter](https://github.com/AmirBayat0/Sneakers-shop-app-Flutter) by AmirBayat0 (Programming with Flexz), published under the Apache License 2.0. The design, the Dart code and the preview image are theirs. When compared in December 2026, 25 of the 26 Dart files were the same as in that project; the only change was the name on the profile screen.
+
+My own part is small: the profile name, the `pubspec.yaml` changes, the added platform folders, the cleanup of generated files and this README. The full list is in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 ## 👤 Contact
 
