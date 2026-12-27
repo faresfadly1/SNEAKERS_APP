@@ -1,6 +1,6 @@
 # Sneakers App - Flutter
 
-A modern and stylish Sneakers App built with Flutter, featuring a beautiful UI design and smooth animations.
+A modern and stylish Sneakers App built with Flutter, featuring a beautiful UI design and smooth animations. It is a copy of an open source tutorial app by AmirBayat0, kept here as Flutter practice (see [Credits](#-credits)). The shoes and the bag use sample data in the code, and there is no real shop, account or payment.
 
 ## 
 
@@ -12,7 +12,8 @@ A modern and stylish Sneakers App built with Flutter, featuring a beautiful UI d
 - Beautiful and responsive UI design
 - Custom animations and transitions
 - Material Design implementation
-- Cross-platform support (iOS, Android, Web)
+- Home, detail, bag and profile screens with sample data
+- Project folders for iOS, macOS, Web, Windows and Linux
 - Custom navigation bar
 - Font Awesome integration
 
@@ -20,8 +21,8 @@ A modern and stylish Sneakers App built with Flutter, featuring a beautiful UI d
 
 Before you begin, ensure you have met the following requirements:
 
-* Flutter SDK (>=2.15.1 <3.0.0)
-* Dart SDK
+* Flutter SDK (checked with Flutter 3.29.0)
+* Dart SDK (included with Flutter; `pubspec.yaml` declares `>=2.15.1 <3.0.0`)
 * Android Studio / XCode (for mobile deployment)
 * Git
 
@@ -88,13 +89,20 @@ flutter run -d chrome
 ```
 
 ### iOS
+
+Start a simulator or connect an iPhone, then:
+
 ```sh
-flutter run -d ios
+flutter run
 ```
 
 ### Android
+
+There is no ready `android/` folder in this repository. The old one is kept in `android_backup/`. Create a new one first, then run the app on a connected device or emulator:
+
 ```sh
-flutter run -d android
+flutter create --platforms=android .
+flutter run
 ```
 
 ### macOS
@@ -102,13 +110,37 @@ flutter run -d android
 flutter run -d macos
 ```
 
+## 🧪 Testing
+
+```sh
+flutter analyze
+flutter test
+```
+
+Checked in December 2026 with Flutter 3.29.0:
+
+- `flutter pub get` installs the locked versions without errors
+- `flutter analyze` reports 2 style and deprecation hints, no errors
+- `flutter test` **fails**: `test/widget_test.dart` is still the counter example that Flutter creates, and this app has no counter. It has to be replaced with a real test.
+
+## ⚠️ Known Limitations
+
+- Sample data only: no backend, sign-in, wishlist storage, checkout or payment
+- 33 packages have newer versions than the ones locked in `pubspec.lock`
+- The app was not run again on every platform listed above
+- The shoe pictures show Nike products. Nike names and images belong to Nike; this project is not connected to Nike
+
 ## 🤝 Contributing
 
 Contributions are welcome! Feel free to submit a Pull Request.
 
 ## 📝 License
 
-This project is licensed under the MIT License - see the LICENSE file for details.
+There is no LICENSE file in this repository yet, so no license is granted here. The project it is based on uses the Apache License 2.0.
+
+## 🙏 Credits
+
+This app is based on [Sneakers-shop-app-Flutter](https://github.com/AmirBayat0/Sneakers-shop-app-Flutter) by AmirBayat0 (Programming with Flexz), published under the Apache License 2.0. The design, the Dart code and the preview image are theirs. When compared in December 2026, 25 of the 26 Dart files were the same as in that project; the only change was the name on the profile screen.
 
 ## 👤 Contact
 
